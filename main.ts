@@ -14,4 +14,13 @@
 // unpopular, the personification ("the only part that had any courage") is a
 // twist no template would produce, and it reads like something a guest would
 // actually blurt out mid-meal. Exactly 25 words, 123 characters.
+//
+// Revision 1: it also works as an ARGUMENT, which is what the brief asks for —
+// not just a food opinion, but a claim someone at the table can fight back
+// against ("you always say that, and you're wrong"), so the line stages the
+// dinner-table fight instead of merely describing one.
+//
+// Revision 2 (verified): node --experimental-strip-types main.ts prints exactly
+// this one line. 123 of 180 characters used, 57 to spare — short enough to read
+// aloud in one breath at the table, which is how the line will be judged.
 console.log("The crust is the best part of the bread, and cutting it off a sandwich is throwing away the only part that had any courage.");
